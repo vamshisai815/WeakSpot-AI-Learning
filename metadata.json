@@ -1,0 +1,6 @@
+{
+  "name": "WeakSpot",
+  "description": "Find the blind spot before the exam does. AI-powered study notes quiz and Confidence Map platform by Team NEXOA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
